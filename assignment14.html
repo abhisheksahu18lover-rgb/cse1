@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested and Responsive Tables</title>
+
+    <style>
+        .table-box {
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Nested Table</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Name</th>
+            <th>Details</th>
+        </tr>
+
+        <tr>
+            <td>Amit</td>
+            <td>
+                <table border="1" cellpadding="5">
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                    <tr>
+                        <td>HTML</td>
+                        <td>85</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>90</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Responsive Table</h2>
+
+    <div class="table-box">
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>College</th>
+                <th>City</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>B.Tech</td>
+                <td>ABES</td>
+                <td>Ghaziabad</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Amit</td>
+                <td>BCA</td>
+                <td>ABC College</td>
+                <td>Delhi</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
